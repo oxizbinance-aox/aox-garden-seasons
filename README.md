@@ -1,10 +1,10 @@
 # Sunpatch — A Four-Season Garden
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/c/best-gardening-game-20261201-2200)
-[![competition](https://img.shields.io/badge/competition-best--gardening--game--20261201--2200-green)](https://make.fun/c/best-gardening-game-20261201-2200)
-[![license](https://img.shields.io/badge/license-MIT-yellow)](LICENSE)
+[![make.fun · best-gardening-game-20261201-2200](https://make.fun/badge/best-gardening-game-20261201-2200.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
+[![rank](https://make.fun/badge/best-gardening-game-20261201-2200/oxizbinance-aox/aox-garden-seasons/rank.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
+[![reward](https://make.fun/badge/best-gardening-game-20261201-2200/oxizbinance-aox/aox-garden-seasons/reward.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
 
-Bounty: [Make the best gardening game — make.fun](https://make.fun/c/best-gardening-game-20261201-2200)
+Bounty: [Make the best gardening game — make.fun](https://make.fun/bounty/best-gardening-game-20261201-2200)
 
 ## The idea
 
