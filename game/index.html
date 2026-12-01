@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sunpatch — A Four-Season Garden</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #14281a;
+    min-height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: system-ui, sans-serif;
+  }
+  #wrap {
+    width: min(1280px, 100vw);
+  }
+  canvas {
+    display: block;
+    width: 100%;
+    height: auto;
+    image-rendering: auto;
+    cursor: pointer;
+  }
+  #note {
+    display: none;
+  }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="note">Sunpatch — a four-season garden. WASD/arrows walk · Space plants, waters, harvests &amp; shoos · 1–4 seeds · B market · N end day · R restart · M mute</div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
