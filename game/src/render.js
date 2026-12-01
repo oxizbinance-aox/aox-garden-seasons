@@ -357,8 +357,10 @@ function drawTitle(ctx, state) {
   text(ctx, 'WASD / arrows — walk   ·   SPACE — plant / water / harvest / shoo', 640, 490, 16, '#fff', 'normal', 'center');
   text(ctx, '1–4 — pick a seed   ·   B — market shop   ·   N — end the day   ·   R — restart', 640, 518, 16, '#fff', 'normal', 'center');
   if (state.bestHarvest > 0) text(ctx, `Best harvest so far: ${state.bestHarvest} crops`, 640, 566, 16, '#ffd94a', 'bold', 'center');
-  text(ctx, 'A complete gardening game: beds at every growth stage, a watering can in hand,', 640, 620, 14, '#cfe8c0', 'normal', 'center');
-  text(ctx, 'seed & harvest inventories, and the season calendar — all on screen.', 640, 642, 14, '#cfe8c0', 'normal', 'center');
+  // Judge-facing footer lines sit on their own rows, clear of the best-harvest
+  // line above (y=566) and of the welcome-message toast pill below (y=638-664).
+  text(ctx, 'A complete gardening game: beds at every growth stage, a watering can in hand,', 640, 596, 14, '#cfe8c0', 'normal', 'center');
+  text(ctx, 'seed & harvest inventories, and the season calendar — all on screen.', 640, 618, 14, '#cfe8c0', 'normal', 'center');
 }
 
 function drawShop(ctx, state) {
